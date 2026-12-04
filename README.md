@@ -9,9 +9,9 @@ You can click the Preview link to take a look at your changes.
 
 ### 👋 Hi, I'm `@AcideFluorhydrique`
 
-Studying **Applied Mathematics** at New York University.
-I build small, private, ad-free tools — mostly apps, browser add-ons and self-hosted services.
-Everything here is free software, and most of it is mirrored on
+Studying **Applied Mathematics** at New York University.  
+I build small, private, ad-free tools — mostly apps, browser add-ons and self-hosted services.  
+Everything here is free software, and most of it is mirrored on  
 [Codeberg](https://codeberg.org/lanticy) and [GitLab](https://gitlab.com/HydrofluoricAcid).
 
 ---
@@ -20,14 +20,14 @@ Everything here is free software, and most of it is mirrored on
 
 | | Project | What it is | Get it |
 |:--:|---|---|---|
-| <img src="https://raw.githubusercontent.com/AcideFluorhydrique/v2rayNG/refs/heads/master/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **Forkray**<br><sub>[source](https://github.com/AcideFluorhydrique/V2rayNG)</sub> | Fork if v2rayNG, built reproducibly from source, with freely licensed routing data | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.v2rayng/) |
-| <img src="https://www.chromium.org/_assets/icon-chromium-96.png" width="50"> | **Chromium Fdroid**<br><sub>[source](https://github.com/AcideFluorhydrique/chromium-fdroid/)</sub> | Built Chromium from source. | *in development* |
+| <img src="https://raw.githubusercontent.com/AcideFluorhydrique/v2rayNG/refs/heads/master/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **Forkray**<br><sub>[source](https://github.com/AcideFluorhydrique/V2rayNG)</sub> | Fork of v2rayNG, built reproducibly from source, with freely licensed routing data | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.v2rayng/) |
+| <img src="https://www.chromium.org/_assets/icon-chromium-96.png" width="50"> | **Chromium Fdroid**<br><sub>[source](https://github.com/AcideFluorhydrique/chromium-fdroid/)</sub> | Chromium built from source. | *in development* |
 | <img src="https://raw.githubusercontent.com/AcideFluorhydrique/carrot/main/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **The Last Carrot**<br><sub>[source](https://github.com/AcideFluorhydrique/carrot)</sub> | A cheerful lane tower-defence game. No ads, trackers, analytics, permissions or network access. | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.carrot/) |
 | <img src="https://codeberg.org/lanticy/guandan/raw/branch/main/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **Guandan**<br><sub>[source](https://codeberg.org/lanticy/guandan)</sub> | The four-player Chinese card game over local Wi-Fi. No server, no account, no sign-up. | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/page.codeberg.lanticy.guandan/) |
 | <img src="https://raw.githubusercontent.com/AcideFluorhydrique/geminiAssist/main/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **geminiAssist**<br><sub>[source](https://github.com/AcideFluorhydrique/geminiAssist)</sub> | A minimal, hardened WebView wrapper for Google Gemini. | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.geminiassist/) |
 | <img src="assets/mapconquer.png" width="50"> | **MapConquer**<br><sub>[source](https://github.com/AcideFluorhydrique/mapconquer)</sub> | Hex-grid turn-based grand strategy. No ads, no trackers, no permissions. | *in development* |
-| <img src="assets/voicememos.png" width="50"> | **Voice Memos**<br><sub>[source](https://github.com/AcideFluorhydrique/voicememos)</sub> | An iOS-style voice recorder for Android with an inline player and a real trim editor, built on the [RecorderApp](https://github.com/tuuhin/RecorderApp) engine. | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.voicememos/)  |
-| <img src="https://codeberg.org/lanticy/encdns/raw/branch/main/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **EncDNS**<br><sub>[source](https://codeberg.org/lanticy/encdns)</sub> |  System-wide DNS over HTTPS / DNS over TLS, nothing else  | *in development* |
+| <img src="assets/voicememos.png" width="50"> | **Voice Memos**<br><sub>[source](https://github.com/AcideFluorhydrique/voicememos)</sub> | An iOS-style voice recorder for Android with an inline player and a real trim editor, built on the [RecorderApp](https://github.com/tuuhin/RecorderApp) engine. | [<img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat&logo=f-droid&logoColor=white">](https://f-droid.org/packages/io.github.acidefluorhydrique.voicememos/) |
+| <img src="https://codeberg.org/lanticy/encdns/raw/branch/main/fastlane/metadata/android/en-US/images/icon.png" width="50"> | **EncDNS**<br><sub>[source](https://codeberg.org/lanticy/encdns)</sub> | System-wide DNS over HTTPS / DNS over TLS, nothing else. | *in development* |
 
 ## 🧩 Browser add-ons
 
@@ -43,7 +43,7 @@ Everything here is free software, and most of it is mirrored on
 | | Project | What it is | Where |
 |:--:|---|---|---|
 | <img src="https://developers.cloudflare.com/_astro/logo.te5VL_aD.svg" width="50"> | **DoH Proxy Pro**<br><sub>[source](https://gitlab.com/HydrofluoricAcid/dns)</sub> | A DNS-over-HTTPS resolver on Cloudflare Workers: parallel racing across the ten fastest upstreams, circuit breaking, geo-selection and adaptive scoring. Meant to be forked and deployed on **your own** Cloudflare account — I run no shared endpoint. | [fork & self-deploy](https://gitlab.com/HydrofluoricAcid/dns) |
-|<img src="https://www.google.co.nz/favicon.ico" width="50">  | **Google Proxy**<br><sub>[source](https://github.com/AcideFluorhydrique/google-proxy)</sub> | A one-click Vercel deployment of a google.com mirror, ~100 kB first paint. | [deploy on Vercel](https://github.com/AcideFluorhydrique/google-proxy) |
+| <img src="https://www.google.co.nz/favicon.ico" width="50"> | **Google Proxy**<br><sub>[source](https://github.com/AcideFluorhydrique/google-proxy)</sub> | A one-click Vercel deployment of a google.com mirror, ~100 kB first paint. | [deploy on Vercel](https://github.com/AcideFluorhydrique/google-proxy) |
 | <img src="https://blog.lanticy.dpdns.org/assets/images/austrian-school-crest.png" width="50"> | **Blog** | Notes on the things above, and everything else. | [blog.lanticy.dpdns.org](https://blog.lanticy.dpdns.org) |
 
 ## 🛠 Desktop & scripts
@@ -66,7 +66,7 @@ I also send patches to projects I use myself. The most notable:
 
 ### 📫 Reach me
 
-[How to email me](https://lanticy.dpdns.org/contact/email/), or open a thread in
+[How to email me](https://lanticy.dpdns.org/contact/email/), or open a thread in  
 [this repository's issues](https://github.com/AcideFluorhydrique/AcideFluorhydrique/issues) if the question is fine in public.
 
 ---
@@ -74,15 +74,3 @@ I also send patches to projects I use myself. The most notable:
 ![metrics](https://github.com/AcideFluorhydrique/AcideFluorhydrique/blob/main/github-metrics.svg)
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=AcideFluorhydrique&theme=darkhub&row=2&column=4)](https://github.com/ryo-ma/github-profile-trophy)
-
-<!---
-<img alt="summary-card" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AcideFluorhydrique&theme=tokyonight" style="width:80%"/>
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=AcideFluorhydrique&layout=pie&theme=tokyonight&langs_count=8)
-
-![Profile Views](https://komarev.com/ghpvc/?username=AcideFluorhydrique)
---->
-
-<!---
-<table><tbody><tr><td><a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/top.png" width="99%" alt="Octo Ring logo" align="top"></a><br><a href="https://octo-ring.com/p/austinhuang0131/prev"><img src="https://octo-ring.com/static/img/widget/prev.png" width="33%" alt="previous" align="top" title="previous profile"></a><a href="https://octo-ring.com/p/austinhuang0131/random"><img src="https://octo-ring.com/static/img/widget/random.png" width="33%" alt="random" align="top" title="random profile"></a><a href="https://octo-ring.com/p/austinhuang0131/next"><img src="https://octo-ring.com/static/img/widget/next.png" width="33%" alt="next" align="top" title="next profile"></a><br><a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/bottom.png" width="99%" alt="check out other GitHub profiles in the Octo Ring" align="top"></a></td></tr></tbody></table>
---->
